@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @taufiqu1400
+- 👋 Hi, I’m @tauturs
 - 👀 I’m interested in urban planning, mapping, and languages.
 - 🌱 I’m currently learning urban planning, mapping, and languages.
 - 💞️ I’m looking to collaborate on all mention above.
